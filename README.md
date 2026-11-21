@@ -1,6 +1,6 @@
 # Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving
 
-[![arXiv](https://shields.io)](https://doi.org/10.48550/arXiv.2611.24840)
+**Paper:** [arXiv:2611.24840](https://doi.org/10.48550/arXiv.2611.24840) | **Venue:** WAM-AD Workshop, WACV 2027
 
 Code for the WAM-AD Workshop paper at WACV 2027.
 
