@@ -2,7 +2,7 @@
 
 **Paper:** [arXiv:2611.24840](https://doi.org/10.48550/arXiv.2611.24840) | **Venue:** WAM-AD Workshop, WACV 2027
 
-Code for the WAM-AD Workshop paper at WACV 2027.
+Code for WACV 2027 WAM-AD Workshop paper.
 
 Action-conditioned world models are expected to predict how a driving scene evolves
 under the ego vehicle's action. This repository measures how strongly such a model
