@@ -1,5 +1,7 @@
 # Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving
 
+[![arXiv](https://shields.io)](https://doi.org/10.48550/arXiv.2611.24840)
+
 Code for the WAM-AD Workshop paper at WACV 2027.
 
 Action-conditioned world models are expected to predict how a driving scene evolves
@@ -159,8 +161,13 @@ assets/                  figures shown in this README
   title     = {Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving},
   author    = {Singh, Binay Kumar and Lobo, Niels Da Vitoria},
   booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
-  year      = {2027}
+  year      = {2027},
+  eprint    = {2611.24840},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi       = {10.48550/arXiv.2611.24840}
 }
+
 ```
 
 ## License
