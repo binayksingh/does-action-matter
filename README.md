@@ -166,7 +166,7 @@ assets/                  figures shown in this README
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
   doi       = {10.48550/arXiv.2611.24840},
-  url       = {https://doi.org/10.48550/arXiv.2611.24840}
+  url       = {https://arxiv.org/abs/2611.24840}
 }
 
 ```
