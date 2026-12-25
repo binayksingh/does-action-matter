@@ -1,6 +1,6 @@
 # Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving
 
-**Paper:** [arXiv:2611.24840](https://doi.org/10.48550/arXiv.2611.24840) | **Venue:** WACV 2027, WAM-AD Workshop
+**Paper:** https://openaccess.thecvf.com/content/WACV2027W/WAM-AD/papers/Singh_Does_the_Action_Matter_Probing_Action-Conditioned_Semantic_Forecasting_as_a_WACVW_2027_paper.pdf | **Venue:** WACV 2027, WAM-AD Workshop
 
 Code for WACV 2027 WAM-AD Workshop paper.
 
