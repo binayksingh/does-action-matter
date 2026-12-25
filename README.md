@@ -157,18 +157,14 @@ assets/                  figures shown in this README
 ## Citation
 
 ```bibtex
-@inproceedings{singh2027action,
-  title     = {Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving},
-  author    = {Singh, Binay Kumar and Lobo, Niels Da Vitoria},
-  booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
-  year      = {2027},
-  eprint    = {2611.24840},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  doi       = {10.48550/arXiv.2611.24840},
-  url       = {https://arxiv.org/abs/2611.24840}
+@InProceedings{Singh_2027_WACV,
+    author    = {Singh, Binay Kumar and Da Vitoria Lobo, Niels},
+    title     = {Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+    month     = {January},
+    year      = {2027},
+    pages     = {130-137}
 }
-
 ```
 
 ## License
